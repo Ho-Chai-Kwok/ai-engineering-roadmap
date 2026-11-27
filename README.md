@@ -4,7 +4,7 @@ I'm working through a roadmap from classical ML to building actual LLM apps, bet
 
 This page is just me keeping track.
 
-So far: 3 of 21 projects are up.
+So far: 5 of 21 projects are up.
 
 **Classical ML** in [classical-ml-projects](https://github.com/Ho-Chai-Kwok/classical-ml-projects)
 
@@ -12,10 +12,10 @@ So far: 3 of 21 projects are up.
 - [x] [Imbalanced classification](https://github.com/Ho-Chai-Kwok/classical-ml-projects/tree/main/02-imbalanced-classification)
 - [x] [Heart disease API](https://github.com/Ho-Chai-Kwok/classical-ml-projects/tree/main/03-heart-disease-api)
 
-**Deep learning** (starts 27 Nov)
+**Deep learning** in [deep-learning-pytorch](https://github.com/Ho-Chai-Kwok/deep-learning-pytorch)
 
-- [ ] Neural network in numpy (27 Nov)
-- [ ] PyTorch training loop (27 Nov)
+- [x] [Neural network in numpy](https://github.com/Ho-Chai-Kwok/deep-learning-pytorch/tree/main/01-numpy-neural-net)
+- [x] [PyTorch training loop](https://github.com/Ho-Chai-Kwok/deep-learning-pytorch/tree/main/02-pytorch-training-loop)
 - [ ] RNN vs LSTM vs transformer (28 Nov)
 
 **Transformers and LLMs** (starts 29 Nov)
