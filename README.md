@@ -6,11 +6,11 @@ This page is just me keeping track.
 
 So far: 3 of 21 projects are up.
 
-**Classical ML** in [classical-ml-projects](https://github.com/BDCALL/classical-ml-projects)
+**Classical ML** in [classical-ml-projects](https://github.com/Ho-Chai-Kwok/classical-ml-projects)
 
-- [x] [AdaBoost from scratch](https://github.com/BDCALL/classical-ml-projects/tree/main/01-adaboost-from-scratch)
-- [x] [Imbalanced classification](https://github.com/BDCALL/classical-ml-projects/tree/main/02-imbalanced-classification)
-- [x] [Heart disease API](https://github.com/BDCALL/classical-ml-projects/tree/main/03-heart-disease-api)
+- [x] [AdaBoost from scratch](https://github.com/Ho-Chai-Kwok/classical-ml-projects/tree/main/01-adaboost-from-scratch)
+- [x] [Imbalanced classification](https://github.com/Ho-Chai-Kwok/classical-ml-projects/tree/main/02-imbalanced-classification)
+- [x] [Heart disease API](https://github.com/Ho-Chai-Kwok/classical-ml-projects/tree/main/03-heart-disease-api)
 
 **Deep learning** (starts 27 Nov)
 
@@ -50,12 +50,12 @@ So far: 3 of 21 projects are up.
 
 ## Stuff that surprised me
 
-- Random labels scored 0.795 accuracy when I picked features before cross-validation. Done properly it was 0.510, which is what random should be. ([Imbalanced classification](https://github.com/BDCALL/classical-ml-projects/tree/main/02-imbalanced-classification))
-- Logistic regression beat XGBoost on the heart disease data. Didn't expect that. ([Heart disease API](https://github.com/BDCALL/classical-ml-projects/tree/main/03-heart-disease-api))
+- Random labels scored 0.795 accuracy when I picked features before cross-validation. Done properly it was 0.510, which is what random should be. ([Imbalanced classification](https://github.com/Ho-Chai-Kwok/classical-ml-projects/tree/main/02-imbalanced-classification))
+- Logistic regression beat XGBoost on the heart disease data. Didn't expect that. ([Heart disease API](https://github.com/Ho-Chai-Kwok/classical-ml-projects/tree/main/03-heart-disease-api))
 
 ## If you only look at three
 
-The PEP chatbot API, the Data analyst agent, and the [Heart disease API](https://github.com/BDCALL/classical-ml-projects/tree/main/03-heart-disease-api). They're the closest to real work: each one is a proper service with an API, tests and a Dockerfile. I'll add live links once they're deployed.
+The PEP chatbot API, the Data analyst agent, and the [Heart disease API](https://github.com/Ho-Chai-Kwok/classical-ml-projects/tree/main/03-heart-disease-api). They're the closest to real work: each one is a proper service with an API, tests and a Dockerfile. I'll add live links once they're deployed.
 
 ## Other bits
 
