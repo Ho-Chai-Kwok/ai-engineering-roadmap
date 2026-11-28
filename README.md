@@ -4,7 +4,7 @@ I'm working through a roadmap from classical ML to building actual LLM apps, bet
 
 This page is just me keeping track.
 
-So far: 5 of 21 projects are up.
+So far: 6 of 21 projects are up.
 
 **Classical ML** in [classical-ml-projects](https://github.com/Ho-Chai-Kwok/classical-ml-projects)
 
@@ -16,7 +16,7 @@ So far: 5 of 21 projects are up.
 
 - [x] [Neural network in numpy](https://github.com/Ho-Chai-Kwok/deep-learning-pytorch/tree/main/01-numpy-neural-net)
 - [x] [PyTorch training loop](https://github.com/Ho-Chai-Kwok/deep-learning-pytorch/tree/main/02-pytorch-training-loop)
-- [ ] RNN vs LSTM vs transformer (28 Nov)
+- [x] [RNN vs LSTM vs transformer](https://github.com/Ho-Chai-Kwok/deep-learning-pytorch/tree/main/03-rnn-vs-transformer)
 
 **Transformers and LLMs** (starts 29 Nov)
 
@@ -52,6 +52,7 @@ So far: 5 of 21 projects are up.
 
 - Random labels scored 0.795 accuracy when I picked features before cross-validation. Done properly it was 0.510, which is what random should be. ([Imbalanced classification](https://github.com/Ho-Chai-Kwok/classical-ml-projects/tree/main/02-imbalanced-classification))
 - Logistic regression beat XGBoost on the heart disease data. Didn't expect that. ([Heart disease API](https://github.com/Ho-Chai-Kwok/classical-ml-projects/tree/main/03-heart-disease-api))
+- A transformer handled a 150-step memory task perfectly, while an RNN and an LSTM were guessing by length 50. ([RNN vs LSTM vs transformer](https://github.com/Ho-Chai-Kwok/deep-learning-pytorch/tree/main/03-rnn-vs-transformer))
 
 ## If you only look at three
 
