@@ -4,7 +4,7 @@ I'm working through a roadmap from classical ML to building actual LLM apps, bet
 
 This page is just me keeping track.
 
-So far: 6 of 21 projects are up.
+So far: 8 of 21 projects are up.
 
 **Classical ML** in [classical-ml-projects](https://github.com/Ho-Chai-Kwok/classical-ml-projects)
 
@@ -18,10 +18,10 @@ So far: 6 of 21 projects are up.
 - [x] [PyTorch training loop](https://github.com/Ho-Chai-Kwok/deep-learning-pytorch/tree/main/02-pytorch-training-loop)
 - [x] [RNN vs LSTM vs transformer](https://github.com/Ho-Chai-Kwok/deep-learning-pytorch/tree/main/03-rnn-vs-transformer)
 
-**Transformers and LLMs** (starts 29 Nov)
+**Transformers and LLMs** in [transformers-from-scratch](https://github.com/Ho-Chai-Kwok/transformers-from-scratch)
 
-- [ ] BPE tokenizer (29 Nov)
-- [ ] Mini GPT (29 Nov)
+- [x] [BPE tokenizer](https://github.com/Ho-Chai-Kwok/transformers-from-scratch/tree/main/01-bpe-tokenizer)
+- [x] [Mini GPT](https://github.com/Ho-Chai-Kwok/transformers-from-scratch/tree/main/02-mini-gpt)
 - [ ] Sampling and cost (30 Nov)
 
 **Prompt engineering** (starts 1 Dec)
