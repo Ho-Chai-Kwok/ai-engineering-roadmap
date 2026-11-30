@@ -4,7 +4,7 @@ I'm working through a roadmap from classical ML to building actual LLM apps, bet
 
 This page is just me keeping track.
 
-So far: 8 of 21 projects are up.
+So far: 9 of 21 projects are up.
 
 **Classical ML** in [classical-ml-projects](https://github.com/Ho-Chai-Kwok/classical-ml-projects)
 
@@ -22,7 +22,7 @@ So far: 8 of 21 projects are up.
 
 - [x] [BPE tokenizer](https://github.com/Ho-Chai-Kwok/transformers-from-scratch/tree/main/01-bpe-tokenizer)
 - [x] [Mini GPT](https://github.com/Ho-Chai-Kwok/transformers-from-scratch/tree/main/02-mini-gpt)
-- [ ] Sampling and cost (30 Nov)
+- [x] [Sampling and cost](https://github.com/Ho-Chai-Kwok/transformers-from-scratch/tree/main/03-sampling-and-cost)
 
 **Prompt engineering** (starts 1 Dec)
 
@@ -53,6 +53,7 @@ So far: 8 of 21 projects are up.
 - Random labels scored 0.795 accuracy when I picked features before cross-validation. Done properly it was 0.510, which is what random should be. ([Imbalanced classification](https://github.com/Ho-Chai-Kwok/classical-ml-projects/tree/main/02-imbalanced-classification))
 - Logistic regression beat XGBoost on the heart disease data. Didn't expect that. ([Heart disease API](https://github.com/Ho-Chai-Kwok/classical-ml-projects/tree/main/03-heart-disease-api))
 - A transformer handled a 150-step memory task perfectly, while an RNN and an LSTM were guessing by length 50. ([RNN vs LSTM vs transformer](https://github.com/Ho-Chai-Kwok/deep-learning-pytorch/tree/main/03-rnn-vs-transformer))
+- Greedy decoding got stuck repeating itself, temperature 1.5 was gibberish, and top-p fixed most of it. ([Sampling and cost](https://github.com/Ho-Chai-Kwok/transformers-from-scratch/tree/main/03-sampling-and-cost))
 
 ## If you only look at three
 
