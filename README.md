@@ -4,7 +4,7 @@ I'm working through a roadmap from classical ML to building actual LLM apps, bet
 
 This page is just me keeping track.
 
-So far: 12 of 21 projects are up.
+So far: 13 of 21 projects are up.
 
 **Classical ML** in [classical-ml-projects](https://github.com/Ho-Chai-Kwok/classical-ml-projects)
 
@@ -30,9 +30,9 @@ So far: 12 of 21 projects are up.
 - [x] [Structured extraction](https://github.com/Ho-Chai-Kwok/prompt-engineering-lab/tree/main/02-structured-extraction) - still need to do the API run
 - [x] [Injection and hallucination](https://github.com/Ho-Chai-Kwok/prompt-engineering-lab/tree/main/03-failure-modes) - still need to do the API run
 
-**RAG** (starts 2 Dec)
+**RAG** in [rag-from-scratch](https://github.com/Ho-Chai-Kwok/rag-from-scratch)
 
-- [ ] Basic RAG (2 Dec)
+- [x] [Basic RAG](https://github.com/Ho-Chai-Kwok/rag-from-scratch/tree/main/01-basic-rag) - still need to do the API run
 - [ ] Retrieval lab (3 Dec)
 - [ ] PEP chatbot API (4 Dec)
 
