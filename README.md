@@ -4,7 +4,7 @@ I'm working through a roadmap from classical ML to building actual LLM apps, bet
 
 This page is just me keeping track.
 
-So far: 13 of 21 projects are up.
+So far: 14 of 21 projects are up.
 
 **Classical ML** in [classical-ml-projects](https://github.com/Ho-Chai-Kwok/classical-ml-projects)
 
@@ -33,7 +33,7 @@ So far: 13 of 21 projects are up.
 **RAG** in [rag-from-scratch](https://github.com/Ho-Chai-Kwok/rag-from-scratch)
 
 - [x] [Basic RAG](https://github.com/Ho-Chai-Kwok/rag-from-scratch/tree/main/01-basic-rag) - still need to do the API run
-- [ ] Retrieval lab (3 Dec)
+- [x] [Retrieval lab](https://github.com/Ho-Chai-Kwok/rag-from-scratch/tree/main/02-retrieval-lab)
 - [ ] PEP chatbot API (4 Dec)
 
 **Agents** (starts 5 Dec)
@@ -54,6 +54,7 @@ So far: 13 of 21 projects are up.
 - Logistic regression beat XGBoost on the heart disease data. Didn't expect that. ([Heart disease API](https://github.com/Ho-Chai-Kwok/classical-ml-projects/tree/main/03-heart-disease-api))
 - A transformer handled a 150-step memory task perfectly, while an RNN and an LSTM were guessing by length 50. ([RNN vs LSTM vs transformer](https://github.com/Ho-Chai-Kwok/deep-learning-pytorch/tree/main/03-rnn-vs-transformer))
 - Greedy decoding got stuck repeating itself, temperature 1.5 was gibberish, and top-p fixed most of it. ([Sampling and cost](https://github.com/Ho-Chai-Kwok/transformers-from-scratch/tree/main/03-sampling-and-cost))
+- Retrieval went from finding the right chunk 77% of the time to 97%, just by changing how I chunk the docs and adding BM25 and a reranker. ([Retrieval lab](https://github.com/Ho-Chai-Kwok/rag-from-scratch/tree/main/02-retrieval-lab))
 
 ## If you only look at three
 
