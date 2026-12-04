@@ -4,7 +4,7 @@ I'm working through a roadmap from classical ML to building actual LLM apps, bet
 
 This page is just me keeping track.
 
-So far: 14 of 21 projects are up.
+So far: 15 of 21 projects are up.
 
 **Classical ML** in [classical-ml-projects](https://github.com/Ho-Chai-Kwok/classical-ml-projects)
 
@@ -34,7 +34,7 @@ So far: 14 of 21 projects are up.
 
 - [x] [Basic RAG](https://github.com/Ho-Chai-Kwok/rag-from-scratch/tree/main/01-basic-rag) - still need to do the API run
 - [x] [Retrieval lab](https://github.com/Ho-Chai-Kwok/rag-from-scratch/tree/main/02-retrieval-lab)
-- [ ] PEP chatbot API (4 Dec)
+- [x] [PEP chatbot API](https://github.com/Ho-Chai-Kwok/rag-from-scratch/tree/main/03-rag-api) - still need to do the API run
 
 **Agents** (starts 5 Dec)
 
@@ -58,7 +58,7 @@ So far: 14 of 21 projects are up.
 
 ## If you only look at three
 
-The PEP chatbot API, the Data analyst agent, and the [Heart disease API](https://github.com/Ho-Chai-Kwok/classical-ml-projects/tree/main/03-heart-disease-api). They're the closest to real work: each one is a proper service with an API, tests and a Dockerfile. I'll add live links once they're deployed.
+The [PEP chatbot API](https://github.com/Ho-Chai-Kwok/rag-from-scratch/tree/main/03-rag-api), the Data analyst agent, and the [Heart disease API](https://github.com/Ho-Chai-Kwok/classical-ml-projects/tree/main/03-heart-disease-api). They're the closest to real work: each one is a proper service with an API, tests and a Dockerfile. I'll add live links once they're deployed.
 
 ## Other bits
 
