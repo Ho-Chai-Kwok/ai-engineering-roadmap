@@ -4,7 +4,7 @@ I'm working through a roadmap from classical ML to building actual LLM apps, bet
 
 This page is just me keeping track.
 
-So far: 15 of 21 projects are up.
+So far: 17 of 21 projects are up.
 
 **Classical ML** in [classical-ml-projects](https://github.com/Ho-Chai-Kwok/classical-ml-projects)
 
@@ -36,10 +36,10 @@ So far: 15 of 21 projects are up.
 - [x] [Retrieval lab](https://github.com/Ho-Chai-Kwok/rag-from-scratch/tree/main/02-retrieval-lab)
 - [x] [PEP chatbot API](https://github.com/Ho-Chai-Kwok/rag-from-scratch/tree/main/03-rag-api) - still need to do the API run
 
-**Agents** (starts 5 Dec)
+**Agents** in [llm-agents](https://github.com/Ho-Chai-Kwok/llm-agents)
 
-- [ ] Agent loop (5 Dec)
-- [ ] MCP notes server (5 Dec)
+- [x] [Agent loop](https://github.com/Ho-Chai-Kwok/llm-agents/tree/main/01-agent-loop) - still need to do the API run
+- [x] [MCP notes server](https://github.com/Ho-Chai-Kwok/llm-agents/tree/main/02-mcp-notes-server)
 - [ ] Data analyst agent (6 Dec)
 
 **Fine-tuning** (starts 7 Dec)
