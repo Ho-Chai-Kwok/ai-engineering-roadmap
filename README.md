@@ -4,7 +4,7 @@ I'm working through a roadmap from classical ML to building actual LLM apps, bet
 
 This page is just me keeping track.
 
-So far: 17 of 21 projects are up.
+So far: 18 of 21 projects are up.
 
 **Classical ML** in [classical-ml-projects](https://github.com/Ho-Chai-Kwok/classical-ml-projects)
 
@@ -40,7 +40,7 @@ So far: 17 of 21 projects are up.
 
 - [x] [Agent loop](https://github.com/Ho-Chai-Kwok/llm-agents/tree/main/01-agent-loop) - still need to do the API run
 - [x] [MCP notes server](https://github.com/Ho-Chai-Kwok/llm-agents/tree/main/02-mcp-notes-server)
-- [ ] Data analyst agent (6 Dec)
+- [x] [Data analyst agent](https://github.com/Ho-Chai-Kwok/llm-agents/tree/main/03-data-analyst-agent) - still need to do the API run
 
 **Fine-tuning** (starts 7 Dec)
 
@@ -58,7 +58,7 @@ So far: 17 of 21 projects are up.
 
 ## If you only look at three
 
-The [PEP chatbot API](https://github.com/Ho-Chai-Kwok/rag-from-scratch/tree/main/03-rag-api), the Data analyst agent, and the [Heart disease API](https://github.com/Ho-Chai-Kwok/classical-ml-projects/tree/main/03-heart-disease-api). They're the closest to real work: each one is a proper service with an API, tests and a Dockerfile. I'll add live links once they're deployed.
+The [PEP chatbot API](https://github.com/Ho-Chai-Kwok/rag-from-scratch/tree/main/03-rag-api), the [Data analyst agent](https://github.com/Ho-Chai-Kwok/llm-agents/tree/main/03-data-analyst-agent), and the [Heart disease API](https://github.com/Ho-Chai-Kwok/classical-ml-projects/tree/main/03-heart-disease-api). They're the closest to real work: each one is a proper service with an API, tests and a Dockerfile. I'll add live links once they're deployed.
 
 ## Other bits
 
