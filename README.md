@@ -4,7 +4,7 @@ I'm working through a roadmap from classical ML to building actual LLM apps, bet
 
 This page is just me keeping track.
 
-So far: 21 of 21 projects are up.
+Finished: all 21 projects are up.
 
 **Classical ML** in [classical-ml-projects](https://github.com/Ho-Chai-Kwok/classical-ml-projects)
 
@@ -67,3 +67,5 @@ The [PEP chatbot API](https://github.com/Ho-Chai-Kwok/rag-from-scratch/tree/main
 There's no separate repo for the engineering side (FastAPI, Docker, SQL, async, caching, logging, evals). That's all mixed into the projects. Everything has tests, and the LLM ones run offline with a fake client so they don't cost anything.
 
 A few of the LLM projects still need a proper run with an API key before their numbers go in, and the QLoRA one needs a GPU. I'll fill those in as I go.
+
+Next: getting the three services deployed.
